@@ -1,0 +1,30 @@
+{
+  "name": "chess-pro",
+  "version": "1.0.0",
+  "description": "Шахматы Pro",
+  "main": "main.js",
+  "scripts": {
+    "build:exe": "electron-builder --win portable"
+  },
+  "build": {
+    "appId": "com.chesspro.app",
+    "productName": "ChessPro",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "main.js",
+      "www/**/*"
+    ],
+    "win": {
+      "target": "portable"
+    }
+  },
+  "devDependencies": {
+    "@capacitor/android": "^6.0.0",
+    "@capacitor/cli": "^6.0.0",
+    "@capacitor/core": "^6.0.0",
+    "electron": "^31.0.0",
+    "electron-builder": "^24.13.3"
+  }
+}
